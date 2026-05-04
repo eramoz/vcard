@@ -3,7 +3,8 @@
     "name1": "UNIVERSIDAD",
     "name2": "NACIONAL DEL",
     "name3": "ALTIPLANO",
-    "logoUrl": "/assets/Logo_UNAP.png"
+    "logoUrl": "/assets/Logo_UNAP.png",
+    "signatureUrl": "/assets/firma.png"
   },
   "user": {
     "fullName": "Edison Jossep Ramos Muñoz",

@@ -316,3 +316,32 @@
 .middle-section.centered {
   justify-content: center;
 }
+
+.signature-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: auto;
+}
+
+.signature-img {
+  height: 60px;
+  object-fit: contain;
+  margin-bottom: 2px;
+  mix-blend-mode: multiply;
+  transform: scale(3);
+}
+
+.signature-line {
+  width: 150px;
+  height: 1px;
+  background-color: #64748b;
+  margin-bottom: 4px;
+}
+
+.signature-role {
+  font-size: 0.7rem;
+  color: #64748b;
+  font-weight: 600;
+  text-transform: uppercase;
+}

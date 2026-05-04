@@ -96,6 +96,13 @@ function App() {
                     <span className="value">{cardData.employment.entryDate}</span>
                   </div>
                 </div>
+
+                {/* Signature Section */}
+                <div className="signature-container">
+                  <img src={cardData.institution.signatureUrl} alt="Firma Autorizada" className="signature-img" />
+                  <div className="signature-line"></div>
+                  <div className="signature-role">Firma Autorizada</div>
+                </div>
               </div>
 
               <div className="card-footer-nfc">
