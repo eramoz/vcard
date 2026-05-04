@@ -1,11 +1,7 @@
 import { useState } from 'react';
 import { RefreshCcw, Wifi } from 'lucide-react';
 import './App.css';
-
-// Usamos el logo de Wikipedia como placeholder realista para la UNAP
-//const LOGO_URL = "https://upload.wikimedia.org/wikipedia/commons/4/41/Logo_UNAP.png";
-const LOGO_URL = "/assets/Logo_UNAP.png";
-const PORTRAIT_URL = "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80";
+import cardData from './data.json';
 
 function App() {
   const [isFlipped, setIsFlipped] = useState(false);
@@ -24,11 +20,11 @@ function App() {
               <div className="card-content">
                 {/* Header Section */}
                 <div className="header-section">
-                  <img src={LOGO_URL} alt="Logo UNAP" className="unap-logo" />
+                  <img src={cardData.institution.logoUrl} alt="Logo Institución" className="unap-logo" />
                   <div className="header-text">
-                    <span>UNIVERSIDAD</span>
-                    <span>NACIONAL DEL</span>
-                    <span>ALTIPLANO</span>
+                    <span>{cardData.institution.name1}</span>
+                    <span>{cardData.institution.name2}</span>
+                    <span>{cardData.institution.name3}</span>
                   </div>
                 </div>
                 <div className="header-line"></div>
@@ -36,15 +32,15 @@ function App() {
                 {/* Middle Section: Photo */}
                 <div className="middle-section centered">
                   <div className="photo-wrapper">
-                    <img src={PORTRAIT_URL} alt="Foto de Perfil" className="portrait" />
+                    <img src={cardData.user.photoUrl} alt="Foto de Perfil" className="portrait" />
                   </div>
                 </div>
 
                 {/* Name Section */}
                 <div className="name-section">
-                  <h2 className="person-name">Edison Jossep Ramos Muñoz</h2>
+                  <h2 className="person-name">{cardData.user.fullName}</h2>
                   <div className="name-line"></div>
-                  <h3 className="person-role">JEFE - OTI</h3>
+                  <h3 className="person-role">{cardData.user.role}</h3>
                 </div>
               </div>
 
@@ -54,7 +50,7 @@ function App() {
                   <Wifi size={24} color="#333" strokeWidth={3} style={{ transform: 'rotate(90deg)' }} />
                   <span className="nfc-box">NFC</span>
                 </div>
-                <div className="id-number">0123456</div>
+                <div className="id-number">{cardData.user.idNumber}</div>
               </div>
             </div>
           </div>
@@ -73,11 +69,11 @@ function App() {
                   <div className="data-group-title">Contacto</div>
                   <div className="data-item">
                     <span className="label">Email</span>
-                    <span className="value">eramos@unap.edu.pe</span>
+                    <span className="value">{cardData.contact.email}</span>
                   </div>
                   <div className="data-item">
                     <span className="label">Teléfono</span>
-                    <span className="value">951 123 456</span>
+                    <span className="value">{cardData.contact.phone}</span>
                   </div>
                 </div>
 
@@ -85,15 +81,19 @@ function App() {
                   <div className="data-group-title">Información Laboral</div>
                   <div className="data-item">
                     <span className="label">Régimen</span>
-                    <span className="value">D.L. 276</span>
+                    <span className="value">{cardData.employment.regime}</span>
                   </div>
                   <div className="data-item">
                     <span className="label">Dependencia</span>
-                    <span className="value">Oficina de TI</span>
+                    <span className="value">{cardData.employment.department}</span>
+                  </div>
+                  <div className="data-item">
+                    <span className="label">Cargo</span>
+                    <span className="value">{cardData.employment.position}</span>
                   </div>
                   <div className="data-item">
                     <span className="label">F. Ingreso</span>
-                    <span className="value">01/03/2018</span>
+                    <span className="value">{cardData.employment.entryDate}</span>
                   </div>
                 </div>
               </div>

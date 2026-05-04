@@ -263,18 +263,24 @@
 .data-item {
   display: flex;
   justify-content: space-between;
+  align-items: flex-start;
   margin-bottom: 0.35rem;
   font-size: 0.8rem;
+  gap: 1rem;
 }
 
 .data-item .label {
   color: #64748b;
+  flex-shrink: 0;
 }
 
 .data-item .value {
   color: #1e293b;
   font-weight: 600;
+  text-align: right;
+  word-break: break-word;
 }
+
 
 /* Action Buttons */
 .action-buttons {

@@ -1,0 +1,24 @@
+{
+  "institution": {
+    "name1": "UNIVERSIDAD",
+    "name2": "NACIONAL DEL",
+    "name3": "ALTIPLANO",
+    "logoUrl": "/assets/Logo_UNAP.png"
+  },
+  "user": {
+    "fullName": "Edison Jossep Ramos Muñoz",
+    "role": "JEFE - OTI",
+    "photoUrl": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80",
+    "idNumber": "0123456"
+  },
+  "contact": {
+    "email": "edisonramos@unap.edu.pe",
+    "phone": "+51 951740283"
+  },
+  "employment": {
+    "regime": "D.L. 276",
+    "department": "Oficina de Tecnologías de la Información",
+    "position": "Jefe de Oficina",
+    "entryDate": "16/03/2026"
+  }
+}
