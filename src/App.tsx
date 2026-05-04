@@ -51,7 +51,7 @@ function App() {
               {/* Footer Section */}
               <div className="card-footer-nfc">
                 <div className="nfc-badge">
-                  <Wifi size={24} color="#333" strokeWidth={3} />
+                  <Wifi size={24} color="#333" strokeWidth={3} style={{ transform: 'rotate(90deg)' }} />
                   <span className="nfc-box">NFC</span>
                 </div>
                 <div className="id-number">0123456</div>
@@ -70,18 +70,14 @@ function App() {
 
               <div className="back-body">
                 <div className="data-group">
-                  <div className="data-group-title">Información Médica</div>
+                  <div className="data-group-title">Contacto</div>
                   <div className="data-item">
-                    <span className="label">Tipo de Sangre</span>
-                    <span className="value">O+</span>
+                    <span className="label">Email</span>
+                    <span className="value">eramos@unap.edu.pe</span>
                   </div>
                   <div className="data-item">
-                    <span className="label">Alergias</span>
-                    <span className="value">Ninguna</span>
-                  </div>
-                  <div className="data-item">
-                    <span className="label">Emergencia</span>
-                    <span className="value">987 654 321</span>
+                    <span className="label">Teléfono</span>
+                    <span className="value">951 123 456</span>
                   </div>
                 </div>
 
@@ -100,23 +96,11 @@ function App() {
                     <span className="value">01/03/2018</span>
                   </div>
                 </div>
-
-                <div className="data-group">
-                  <div className="data-group-title">Contacto</div>
-                  <div className="data-item">
-                    <span className="label">Email</span>
-                    <span className="value">eramos@unap.edu.pe</span>
-                  </div>
-                  <div className="data-item">
-                    <span className="label">Teléfono</span>
-                    <span className="value">951 123 456</span>
-                  </div>
-                </div>
               </div>
 
               <div className="card-footer-nfc">
                 <div className="nfc-badge">
-                  <span style={{ fontSize: '0.7rem', color: '#666', fontWeight: 600 }}>Propiedad de la UNA Puno</span>
+                  <span style={{ fontSize: '0.7rem', color: '#666', fontWeight: 600 }}>Propiedad de la Universidad Nacional del Altiplano</span>
                 </div>
               </div>
             </div>
